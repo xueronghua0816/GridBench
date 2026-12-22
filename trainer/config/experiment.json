@@ -1,0 +1,84 @@
+{
+  "scenario": "IEEE33-PV-3BESS-fine-v2",
+  "step_minutes": 5,
+  "soc_grid_pct": 0.2,
+  "batteries": [
+    {
+      "name": "B18",
+      "bus": 18,
+      "e_mwh": 1.0,
+      "p_mw": 0.5,
+      "eta_c": 0.95,
+      "eta_d": 0.95,
+      "lo": 10,
+      "hi": 90,
+      "start": 50,
+      "target": 50
+    },
+    {
+      "name": "B25",
+      "bus": 25,
+      "e_mwh": 1.0,
+      "p_mw": 0.5,
+      "eta_c": 0.95,
+      "eta_d": 0.95,
+      "lo": 10,
+      "hi": 90,
+      "start": 50,
+      "target": 50
+    },
+    {
+      "name": "B33",
+      "bus": 33,
+      "e_mwh": 1.0,
+      "p_mw": 0.5,
+      "eta_c": 0.95,
+      "eta_d": 0.95,
+      "lo": 10,
+      "hi": 90,
+      "start": 50,
+      "target": 50
+    }
+  ],
+  "pv": {
+    "bus": 18,
+    "capacity_mw": 0.8
+  },
+  "grid": {
+    "slack_pu": 1.04,
+    "min_pu": 0.95,
+    "max_pu": 1.05,
+    "max_import_mw": 10.0,
+    "min_import_mw": 0.0,
+    "ampacity_headroom": 1.25,
+    "ampacity_step_a": 50.0,
+    "sweep_tol": 1e-12,
+    "max_iterations": 80
+  },
+  "cost": {
+    "mean_price_cny_mwh": 700.0,
+    "wear_per_internal_mwh_cny": 40.0
+  },
+  "profile": {
+    "peak_load_multiplier": 1.0,
+    "error_sd": [
+      0.03,
+      0.2,
+      0.1
+    ],
+    "corr_minutes": [
+      60,
+      30,
+      30
+    ]
+  },
+  "test": {
+    "first_seed": 33001,
+    "count": 20
+  },
+  "reserve": {
+    "charge_before_23_pct": 1,
+    "charge_after_23_pct": 2,
+    "discharge_pct": 2
+  }
+}

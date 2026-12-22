@@ -1,0 +1,53 @@
+.plot{position:relative;min-height:90px;max-width:100%;color:#6c8193;touch-action:pan-y;cursor:crosshair}
+.plot svg{font:11px var(--num);fill:#718296;overflow:visible}
+.plotTip{pointer-events:none;position:absolute;top:3px;z-index:2;background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 12px;box-shadow:0 6px 24px #132b4320;font-size:12px;color:var(--ink);max-width:min(300px,90%);overflow-wrap:anywhere}.plotTip .between{margin-top:5px;gap:12px}
+.legend{display:flex;align-items:center;gap:15px;flex-wrap:wrap;color:var(--sub);font-size:12px;overflow-wrap:anywhere;max-width:100%}
+.qrow{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:11px;margin:0 0 15px}
+.statBar{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;padding:18px 0}
+.statBar>div{min-width:0;padding:0 clamp(15px,1.6vw,28px)}
+.statBar>div+div{border-left:1px solid var(--edge)}
+.statTitle{display:flex;align-items:center;color:var(--sub);gap:7px;font-size:12.5px}
+.statTitle .ico{color:#697f98}
+.statValue{font-weight:620;font-size:clamp(21px,1.85vw,30px);line-height:1.35;letter-spacing:-.65px;margin:5px 0;overflow-wrap:anywhere}
+.statValue span{font-size:13px;font-weight:500;color:var(--sub);letter-spacing:0}
+.statHint{font-size:12px;color:var(--sub)}
+.reportGrid{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:16px;align-items:stretch}
+.sideValue{display:flex;align-items:center;justify-content:space-between;gap:9px}
+.sideValue strong{font-size:16px}
+.sideV{background:#f5f8fb;border:1px solid #e6edf3;padding:10px 13px;border-radius:9px}
+.breakdown .kv{font-size:12.5px}
+.moneyLine{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:0 0 3px;font-size:13px}
+.currency{font-size:20px;font-weight:640;letter-spacing:-.5px}
+.billTrack{height:6px;border-radius:8px;background:#eaf0f6;overflow:hidden}
+.billTrack span{height:100%;display:block;background:var(--c);border-radius:8px}
+.refs{display:flex;gap:12px;align-items:center;max-width:100%;flex-wrap:wrap}
+.refs .ell{max-width:320px}
+.pairFlag{font-size:12px;color:#79889b;margin:0 2px}
+.comparison td,.comparison th{padding-top:9px;padding-bottom:9px}
+.comparison .mark{margin-right:1px}
+.comparison .tight{max-width:225px;overflow:hidden;text-overflow:ellipsis}
+.compactNotes{padding:12px 21px;color:var(--sub);font-size:12px;border-top:1px solid var(--edge)}
+.traceTop{padding:17px 22px}.traceTime{font-size:24px;font-weight:610;letter-spacing:-.5px}
+.rangeWrap{display:flex;flex-direction:column;gap:1px;flex:1;min-width:160px}
+.vStrip{padding:12px 18px;border-radius:10px;background:#f6f8fb}
+.assetVal{display:grid;grid-template-columns:1fr 1fr;gap:11px 15px}
+.assetVal .num{font-size:18px;font-weight:600}
+.svgFeeder{max-width:100%;margin:0 auto;border-radius:10px;background:radial-gradient(circle,#d9e2eb 1px,transparent 1.3px) 0 0/16px 16px,#f8fafc}
+.svgFeeder g[data-act]{cursor:pointer}.svgFeeder g[data-act]:hover circle{stroke:#092a44;stroke-width:3px}
+.assetTile{display:flex;align-items:flex-start;gap:13px;padding:16px 0}
+.assetTile+.assetTile{border-top:1px solid var(--edge)}
+.detailsText{font-size:13px;color:var(--sub);line-height:1.8}
+.infoMatrix{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.infoMatrix .kv{padding:7px 0;border-bottom:1px solid var(--edge)}
+.baseList{display:flex;flex-direction:column;gap:0}
+.baseList button{display:flex;text-align:left;align-items:center;white-space:normal;justify-content:space-between;gap:12px;padding:15px 20px;border-top:1px solid var(--edge);min-height:72px}
+.baseList button.on{background:#eff9f6;box-shadow:inset 3px 0 0 var(--teal);color:#08726a}
+.baseList button .grow{font-size:13.5px}.baseList button small{display:block;font-size:12px;margin-top:3px;color:var(--sub)}
+.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.listClean{margin:0;padding:0 0 0 20px;font-size:13px;line-height:1.85;color:var(--sub)}
+.listClean li+li{margin-top:6px}
+.exportItem{border:1px solid var(--line);border-radius:10px;padding:13px;display:flex;gap:13px;white-space:normal;justify-content:flex-start;text-align:left;width:100%}
+.exportItem:hover{background:var(--tint);border-color:#b2ded7}
+.exportItem .sm{display:block;margin-top:4px}
+.stepBadge{font-size:11px;color:var(--accent);background:#ecf8f6;padding:2px 6px;border-radius:5px;font-weight:650}
+

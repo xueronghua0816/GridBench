@@ -1,0 +1,25 @@
+.fitSteps{display:flex;align-items:center;gap:11px;font-size:12px;color:var(--sub);margin-bottom:1px}
+.fitSteps>i{height:1px;background:var(--edge);flex:1}
+.fitSteps>div,.fitSteps span{display:flex;align-items:center;gap:7px}
+.fitSteps span{background:#f0f3f7;border-radius:50%;width:22px;height:22px;justify-content:center;font-weight:650}
+.fitSteps .active{font-weight:650;color:#007b74}.fitSteps .active span{color:white;background:#00877c}
+.fitSteps .past span{background:#e3f6f0;color:#028376}
+.fitInputs{gap:12px}.fitNoise{padding:0!important;cursor:pointer}
+.fitNoiseSettings:not([hidden]){background:#f6f8fb;display:flex;gap:12px;padding:14px;border-radius:10px;flex-direction:column}
+.fitSummary,.fitEstimate{padding:14px 17px;background:#f5f8fa;border-radius:11px;border:1px solid #dfe7ed}
+.fitEstimate{background:#f0faf7;color:#007369;border-color:#cceae1}
+.fitBig{font-size:28px;line-height:1.36;letter-spacing:-.5px;font-weight:700;margin:6px 0 3px;color:#093f3c}
+.fitFine{font-size:12px;color:var(--sub);line-height:1.8}
+.fitBars{display:flex;flex-direction:column;gap:10px}
+.fitBars>div{display:grid;align-items:center;grid-template-columns:105px 1fr 162px;gap:12px;font-size:12px}
+.fitBars i,.fitBars b{height:7px;display:block;background:#e9eff3;overflow:hidden;border-radius:6px}
+.fitBars b{background:#159d90;min-width:0}
+.fitBars strong{text-align:right;font-weight:550;font-variant-numeric:tabular-nums}
+.fitChecklist{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fitChecklist>div{font-size:12px;padding:8px 10px;display:flex;justify-content:space-between;border-radius:6px;background:#f7f9fb;color:#647287}
+.fitChecklist .done{background:#e9f7f1;color:#027e70}.fitChecklist .working{background:#ecf1ff;color:#465ed1}
+.fitChecklist i{font-style:normal}.fitSummary p{margin:1px 0}
+.fitSummary .between+h3,.fitSummary p+h3{margin-top:6px}
+.fitActions{gap:8px}.fitStrip{padding:15px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#f1faf8;border:1px solid #cfe9e3;border-radius:12px}
+.fitStrip p{margin:5px 0 0;font-size:12px;color:#516e78}.fitStrip b{color:#076b64}
+@media(max-width:620px){.fitBars>div{grid-template-columns:84px 1fr 127px;gap:6px}.fitBig{font-size:23px}.fitSteps{gap:5px}.fitInputs{gap:8px}}

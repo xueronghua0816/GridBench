@@ -1,0 +1,23 @@
+{
+  "study":"controlled_size_and_updates",
+  "grids":[1,5],
+  "widths":[128,512],
+  "depth":2,
+  "seeds":[202612,202613,202614],
+  "train_epochs":960,
+  "save_epochs":[5,20,60,120,180,240,360,480,720,960],
+  "evaluation_epochs":[240,960],
+  "batch_pairs":1024,
+  "learning_rate":0.003,
+  "lr_decay":0.55,
+  "decay_epochs":[41,101,181,221],
+  "gradient_clip":2.0,
+  "weight_decay":0.0001,
+  "slope_weight":1.0,
+  "optimizer":"AdamW",
+  "fixed_targets":true,
+  "legacy_days":{"start":33001,"n":20},
+  "fresh_days":{"start":35001,"n":20},
+  "bootstrap_seed":57821,
+  "min_material_gain_cny_per_day":1.0
+}
